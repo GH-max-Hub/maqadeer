@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# بعد حجز النطاق استبدل YOUR-DOMAIN بعنوان الموقع
+Sitemap: https://YOUR-DOMAIN/sitemap.xml

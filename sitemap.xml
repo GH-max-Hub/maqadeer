@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- بعد حجز النطاق استبدل YOUR-DOMAIN بعنوان الموقع -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-DOMAIN/?lang=en</loc></url>
+  <url><loc>https://YOUR-DOMAIN/?lang=ur</loc></url>
+  <url><loc>https://YOUR-DOMAIN/?lang=id</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/crops-nisab.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/cubit-cm.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/dinar-gram.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/dirham-gram.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/farsakh-km.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/gold-nisab.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/jarib-m2.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/mile-metre.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/mudd-litre.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/qasr-distance.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/qullatayn-litre.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/ratl-gram.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/sa-kg.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/sa-litre.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/silver-nisab.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/span-cm.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/uqiyah-gram.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/wasq-kg.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN/q/zakat-fitr.html</loc></url>
+</urlset>
